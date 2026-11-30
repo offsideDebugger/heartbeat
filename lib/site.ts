@@ -1,0 +1,82 @@
+export const site = {
+  name: "Daksh Thakurani",
+  location: "Vadodara, Gujarat, India",
+  email: "thakurwanidakshh@gmail.com",
+  education: {
+    program: "Bachelor of Computer Applications",
+    school: "Maharaja Sayajirao University, Vadodara",
+    years: "2024–2028",
+    cgpa: "8.9/10",
+  },
+  social: [
+    {
+      label: "GitHub",
+      href: "https://github.com/offsideDebugger",
+    },
+    {
+      label: "LinkedIn",
+      href: "https://www.linkedin.com/in/dakshh-thakurwani-59673a347",
+    },
+    {
+      label: "Email",
+      href: "mailto:thakurwanidakshh@gmail.com",
+    },
+  ],
+  technologies: [
+    "Next.js",
+    "TypeScript",
+    "Node.js",
+    "PostgreSQL",
+    "Playwright",
+    "Tailwind CSS",
+    "Zustand",
+    "Recharts",
+  ],
+} as const;
+
+export type Project = {
+  name: string;
+  summary: string;
+  problem: string;
+  implementation: string;
+  technologies: readonly string[];
+  links: {
+    github: string;
+    live: string;
+  };
+};
+
+export const projects: readonly Project[] = [
+  {
+    name: "Offsyde",
+    summary: "Website debugging and audit tool",
+    problem:
+      "Inspecting a live site for frontend and backend issues across routes is slow and inconsistent when done by hand.",
+    implementation:
+      "Offsyde crawls a site and runs automated audits. Route analysis and UI testing use Playwright with Sparticuz Chromium for headless checks. A reporting layer aggregates audit metrics and route-level diagnostics into shareable reports.",
+    technologies: [
+      "Next.js",
+      "Playwright",
+      "Sparticuz Chromium",
+      "Zustand",
+      "Tailwind CSS",
+    ],
+    links: {
+      github: "https://github.com/offsideDebugger/Offsyde-Debuggee",
+      live: "https://offsyde.vercel.app",
+    },
+  },
+  {
+    name: "BucksBunny",
+    summary: "Expense tracking and invoice tool",
+    problem:
+      "Personal and small-scale billing needs a single place to watch balances, understand spending, and produce structured invoices.",
+    implementation:
+      "BucksBunny calculates balances in real time and presents financial summaries. Spending patterns are visualized with Recharts. A custom invoice generator outputs printable layouts for structured billing.",
+    technologies: ["Next.js", "Tailwind CSS", "Recharts"],
+    links: {
+      github: "https://github.com/offsideDebugger/Saas",
+      live: "https://bucks-bunny.vercel.app",
+    },
+  },
+];
