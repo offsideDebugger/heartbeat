@@ -79,4 +79,23 @@ export const projects: readonly Project[] = [
       live: "https://bucks-bunny.vercel.app",
     },
   },
+  {
+    name: "NoteGenix",
+    summary: "Academic resource platform",
+    problem:
+      "Students need a reliable place to find university notes organized by academic year, semester, and subject, especially during exam periods when resources are scattered across drives and chats.",
+    implementation:
+      "NoteGenix catalogs 36 subjects and 276+ academic resources with embedded Google Drive document previews, direct and shareable subject URLs, and a responsive interface. Community contributions and issue reporting run through GitHub, and the platform has been maintained for about two years with recurring traffic during examination periods.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "Tailwind CSS",
+      "Framer Motion",
+      "Radix UI",
+    ],
+    links: {
+      github: "https://github.com/offsideDebugger/NoteGenixV2",
+      live: "https://www.notegenix.website/",
+    },
+  },
 ];
