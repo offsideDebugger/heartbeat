@@ -48,6 +48,28 @@ export type Project = {
 
 export const projects: readonly Project[] = [
   {
+    name: "TraceLens",
+    summary: "AI-assisted log ingestion and investigation platform",
+    problem:
+      "Application logs can be noisy and difficult to investigate. Developers need a way to process structured logs, identify recurring errors, and turn raw events into actionable incident insights.",
+    implementation:
+      "TraceLens ingests JSONL/NDJSON log files and processes them asynchronously through BullMQ and Redis using dedicated background workers. Events are validated, batch-processed, and persisted in PostgreSQL. Fingerprint-based error grouping and time-based analysis help identify recurring issues. Groq API powers AI-assisted investigations, turning log evidence into structured analysis, highlighting missing evidence, and suggesting further investigation steps.",
+    technologies: [
+      "Next.js",
+      "TypeScript",
+      "PostgreSQL",
+      "Drizzle ORM",
+      "Redis",
+      "BullMQ",
+      "Groq API",
+      "Docker",
+    ],
+    links: {
+      github: "https://github.com/offsideDebugger/traceLens",
+      live: "",
+    },
+  },
+  {
     name: "Offsyde",
     summary: "Website debugging and audit tool",
     problem:
