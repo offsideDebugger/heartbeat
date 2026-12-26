@@ -84,7 +84,7 @@ export const projects: readonly Project[] = [
       "Tailwind CSS",
     ],
     links: {
-      github: "https://github.com/offsideDebugger/Offsyde-Debuggee",
+      github: "https://github.com/offsideDebugger/Offsyde-Debugger",
       live: "https://offsyde.vercel.app",
     },
   },
