@@ -42,7 +42,7 @@ export type Project = {
   technologies: readonly string[];
   links: {
     github: string;
-    live: string;
+    live?: string;
   };
 };
 
@@ -66,7 +66,7 @@ export const projects: readonly Project[] = [
     ],
     links: {
       github: "https://github.com/offsideDebugger/traceLens",
-      live: "",
+
     },
   },
   {

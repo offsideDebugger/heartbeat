@@ -52,18 +52,20 @@ export function ProjectsSection() {
                     {` for ${project.name} (opens in a new tab)`}
                   </span>
                 </a>
-                <a
-                  href={project.links.live}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  className="inline-flex min-h-11 items-center gap-1 text-sm text-accent transition-colors duration-200 hover:text-accent-hover"
-                >
-                  Live demo
-                  <ArrowUpRight className="size-3.5" aria-hidden="true" />
-                  <span className="sr-only">
-                    {` for ${project.name} (opens in a new tab)`}
-                  </span>
-                </a>
+                {project.links.live && (
+                  <a
+                    href={project.links.live}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="inline-flex min-h-11 items-center gap-1 text-sm text-accent transition-colors duration-200 hover:text-accent-hover"
+                  >
+                    Live demo
+                    <ArrowUpRight className="size-3.5" aria-hidden="true" />
+                    <span className="sr-only">
+                      {` for ${project.name} (opens in a new tab)`}
+                    </span>
+                  </a>
+                )}
               </div>
             </article>
           </li>
